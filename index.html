@@ -23,7 +23,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Libre+Baskerville:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/juzgados-leon-movil.webp" type="image/webp" media="(max-width: 720px)" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Libre+Baskerville:wght@400;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Libre+Baskerville:wght@400;700&amp;display=swap" rel="stylesheet"></noscript>
   <style>
     :root {
       --ink: #102033;
@@ -155,7 +157,8 @@
       overflow: hidden;
       color: var(--white);
       background-color: var(--navy);
-      background-image: linear-gradient(90deg, rgba(11,31,51,.97) 0%, rgba(11,31,51,.92) 43%, rgba(11,31,51,.72) 100%), url('assets/juzgados-leon.webp');
+      --hero-photo: url('assets/juzgados-leon.webp');
+      background-image: linear-gradient(90deg, rgba(11,31,51,.97) 0%, rgba(11,31,51,.92) 43%, rgba(11,31,51,.72) 100%), var(--hero-photo);
       background-size: cover;
       background-position: center 54%;
     }
@@ -478,6 +481,7 @@
       .navbar { min-height: 72px; gap: 8px; }
       .contact { scroll-margin-top: -24px; }
       .brand-logo { width: min(188px, 45vw); max-height: 46px; }
+      .hero { --hero-photo: url('assets/juzgados-leon-movil.webp'); }
       .hero::after { right: -410px; }
       .hero-grid { padding-block: 62px 70px; gap: 52px; }
       .hero-actions { display: grid; }
@@ -609,7 +613,7 @@
   <header class="site-header">
     <nav class="navbar container" aria-label="Navegación principal">
       <a class="brand" href="#inicio" aria-label="Antonio Aláez, inicio">
-        <img class="brand-logo" src="assets/logo-actual.webp" alt="Aláez — Procurador de los Tribunales" width="1000" height="310">
+        <img class="brand-logo" src="assets/logo-web.webp" alt="Aláez — Procurador de los Tribunales" width="720" height="271">
       </a>
       <a class="mobile-call" href="tel:+34606375639" aria-label="Llamar al 606 375 639">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.6 10.8c1.8 3.5 3.2 4.9 6.7 6.7l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.7 3.8.7.6 0 1 .4 1 1v3.5c0 .6-.4 1-1 1C10.6 21.3 2.7 13.4 2.7 3.6c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.7 3.8.1.4 0 .8-.2 1.1l-2.1 2.3Z"/></svg>
@@ -688,7 +692,7 @@
         <div class="profile-visual" aria-hidden="true">
           <img class="profile-photo profile-photo--windows" src="assets/catedral-vidrieras-leon.webp" alt="" loading="lazy" decoding="async">
           <img class="profile-photo profile-photo--exterior" src="assets/catedral-exterior-leon.webp" alt="" loading="lazy" decoding="async">
-          <img class="profile-logo" src="assets/logo-vertical-actual.webp" alt="" width="920" height="480">
+          <img class="profile-logo" src="assets/logo-vertical-actual.webp" alt="" width="1256" height="1634" loading="lazy" decoding="async">
         </div>
         <div class="profile-content">
           <p class="eyebrow light">Perfil profesional</p>
@@ -824,7 +828,7 @@
     <div class="container">
       <div class="footer-top">
         <a class="brand" href="#inicio" aria-label="Antonio Aláez, volver al inicio">
-          <img class="brand-logo" src="assets/logo-actual.webp" alt="Aláez — Procurador de los Tribunales" width="1000" height="310">
+          <img class="brand-logo" src="assets/logo-web.webp" alt="Aláez — Procurador de los Tribunales" width="720" height="271">
         </a>
         <ul class="footer-nav">
           <li><a href="#partidos">Partidos judiciales</a></li>
