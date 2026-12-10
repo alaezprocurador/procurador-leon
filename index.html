@@ -396,6 +396,7 @@
     .field input::placeholder, .field textarea::placeholder { color: var(--muted); }
     .field-hint { margin: -1px 0 0; color: var(--muted); font-size: .75rem; line-height: 1.45; }
     .form-note { margin: 8px 0; color: var(--muted); font-size: .8rem; }
+    .form-note a { color: var(--blue); text-decoration: underline; text-underline-offset: .15em; }
     .submit-button { width: 100%; margin-top: 12px; border: 0; cursor: pointer; }
     .honeypot { position: absolute; left: -9999px; }
 
@@ -815,9 +816,10 @@
               <div class="field full">
                 <label for="message">Datos del asunto</label>
                 <textarea id="message" name="message" aria-describedby="message-help" placeholder="Indique el órgano judicial y la actuación para la que solicita presupuesto" required maxlength="2000"></textarea>
-                <p class="field-hint" id="message-help">Describa brevemente la actuación. Evite incluir datos sensibles o información identificativa de otras personas.</p>
+                <p class="field-hint" id="message-help">Describa brevemente la actuación. No incluya datos sensibles, documentación confidencial ni datos identificativos de otras personas.</p>
               </div>
             </div>
+            <p class="form-note">Antonio Aláez Gutiérrez tratará sus datos para atender su consulta y preparar un presupuesto si procede. Puede ejercer sus derechos en <a href="mailto:alaezprocurador@gmail.com">alaezprocurador@gmail.com</a>. Consulte la <a href="privacidad.html">política de privacidad</a>.</p>
             <button class="button button-dark submit-button" type="submit">Enviar solicitud de presupuesto</button>
           </form>
         </div>
@@ -837,6 +839,7 @@
           <li><a href="#sobre-mi">Sobre mí</a></li>
           <li><a href="#presupuesto">Presupuesto</a></li>
           <li><a href="guias/contratar-procurador-leon.html">Cómo contratar procurador en León</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
         </ul>
       </div>
       <div class="footer-bottom">
