@@ -34,6 +34,7 @@
       --blue: #285b7d;
       --gold: #ef0303;
       --gold-light: #ffd1d1;
+      --red-text: #bb2531;
       --paper: #f7f4ee;
       --white: #ffffff;
       --muted: #66717e;
@@ -91,7 +92,7 @@
       text-transform: uppercase;
     }
     .eyebrow::before { content: ""; width: 34px; height: 1px; background: currentColor; }
-    .eyebrow.light { color: var(--gold); }
+    .eyebrow.light { color: var(--gold-light); }
     h1, h2, h3, p { margin-top: 0; }
     h1, h2 { font-family: var(--serif); line-height: 1.16; letter-spacing: -.025em; }
     h1 { max-width: 820px; margin-bottom: 24px; font-size: clamp(2.65rem, 6vw, 5.25rem); }
@@ -114,7 +115,7 @@
       transition: transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
     }
     .button:hover { transform: translateY(-2px); }
-    .button-primary { color: var(--white); background: var(--gold); box-shadow: 0 10px 30px rgba(197,31,46,.24); }
+    .button-primary { color: var(--white); background: var(--red-text); box-shadow: 0 10px 30px rgba(197,31,46,.24); }
     .button-primary:hover { background: #a91825; }
     .button-secondary { color: var(--white); border-color: rgba(255,255,255,.3); background: rgba(255,255,255,.06); }
     .button-secondary:hover { border-color: rgba(255,255,255,.6); background: rgba(255,255,255,.1); }
@@ -192,7 +193,7 @@
       gap: clamp(50px, 7vw, 100px);
       padding-block: 86px 96px;
     }
-    .hero .eyebrow { color: var(--gold); }
+    .hero .eyebrow { color: var(--gold-light); }
     .hero-intro { max-width: 700px; margin-bottom: 34px; color: rgba(255,255,255,.77); font-size: clamp(1.08rem, 2vw, 1.26rem); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .credential-line { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 35px; color: rgba(255,255,255,.66); font-size: .88rem; }
@@ -216,7 +217,7 @@
       border-radius: 1px 20px 1px 20px;
       pointer-events: none;
     }
-    .card-kicker { margin-bottom: 12px; color: var(--gold); font-size: .74rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+    .card-kicker { margin-bottom: 12px; color: var(--gold-light); font-size: .74rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
     .case-card h2 { margin-bottom: 28px; font-size: clamp(1.7rem, 3vw, 2.35rem); }
     .control-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
     .control-list li { display: flex; gap: 14px; align-items: center; padding: 18px 0; border-top: 1px solid rgba(255,255,255,.13); color: rgba(255,255,255,.8); }
@@ -238,7 +239,7 @@
     .trust-item { min-height: 132px; display: flex; align-items: center; gap: 17px; padding: 28px 36px; border-right: 1px solid var(--line); }
     .trust-item:first-child { padding-left: 0; }
     .trust-item:last-child { padding-right: 0; border-right: 0; }
-    .trust-number { color: var(--gold); font-family: var(--serif); font-size: 1.9rem; }
+    .trust-number { color: var(--red-text); font-family: var(--serif); font-size: 1.9rem; }
     .trust-item strong { display: block; margin-bottom: 2px; font-size: .97rem; }
     .trust-item span:last-child { display: block; color: var(--muted); font-size: .86rem; }
 
@@ -250,7 +251,7 @@
     .service-card { min-height: 290px; padding: clamp(30px, 5vw, 48px); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--white); transition: background .25s ease, transform .25s ease, box-shadow .25s ease; }
     .service-card:hover { position: relative; z-index: 1; background: var(--paper); box-shadow: var(--shadow-sm); transform: translateY(-4px); }
     .service-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 48px; }
-    .service-index { color: var(--gold); font-family: var(--serif); font-size: 1.4rem; }
+    .service-index { color: var(--red-text); font-family: var(--serif); font-size: 1.4rem; }
     .service-icon { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; color: var(--blue); background: #edf3f6; }
     .service-icon svg { width: 21px; height: 21px; }
     .service-card h3 { margin-bottom: 12px; color: var(--navy); font-family: var(--serif); font-size: 1.35rem; }
@@ -262,7 +263,7 @@
     .approach-copy .section-copy { margin-bottom: 28px; }
     .steps { counter-reset: step; border-top: 1px solid #cfd5d7; }
     .step { counter-increment: step; display: grid; grid-template-columns: 66px 1fr; gap: 20px; padding: 34px 0; border-bottom: 1px solid #cfd5d7; }
-    .step::before { content: "0" counter(step); color: var(--gold); font-family: var(--serif); font-size: 1.35rem; }
+    .step::before { content: "0" counter(step); color: var(--red-text); font-family: var(--serif); font-size: 1.35rem; }
     .step h3 { margin-bottom: 9px; color: var(--navy); font-family: var(--serif); font-size: 1.25rem; }
     .step p { margin: 0; color: var(--muted); }
 
@@ -328,7 +329,7 @@
     .interactive-courts { position: relative; margin-top: 0; padding: 12px 20px; border-radius: 20px; background: #edf3f6; }
     .map-heading { position: absolute; top: 16px; right: 24px; z-index: 1; text-align: right; }
     .map-heading p { margin: 0; color: var(--navy); font-weight: 700; }
-    .map-active { color: var(--gold) !important; }
+    .map-active { color: var(--red-text) !important; }
     .district-map { display: block; width: min(100%, 850px); max-height: calc(100svh - 230px); height: auto; margin: 0 auto; overflow: visible; }
     .district { cursor: pointer; outline: none; }
     .district path { fill: #c4d5e0; stroke: #fff; stroke-width: 2; vector-effect: non-scaling-stroke; transition: fill .18s, stroke .18s, stroke-width .18s; }
@@ -392,7 +393,7 @@
     .field select { cursor: pointer; }
     .field textarea { min-height: 110px; max-height: 420px; height: auto; field-sizing: content; padding: 13px 14px; resize: vertical; }
     .field input:focus, .field textarea:focus, .field select:focus { outline: 0; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(40,91,125,.13); }
-    .field input::placeholder, .field textarea::placeholder { color: #929aa1; }
+    .field input::placeholder, .field textarea::placeholder { color: var(--muted); }
     .field-hint { margin: -1px 0 0; color: var(--muted); font-size: .75rem; line-height: 1.45; }
     .form-note { margin: 8px 0; color: var(--muted); font-size: .8rem; }
     .submit-button { width: 100%; margin-top: 12px; border: 0; cursor: pointer; }
@@ -692,7 +693,7 @@
         <div class="profile-visual" aria-hidden="true">
           <img class="profile-photo profile-photo--windows" src="assets/catedral-vidrieras-leon.webp" alt="" loading="lazy" decoding="async">
           <img class="profile-photo profile-photo--exterior" src="assets/catedral-exterior-leon.webp" alt="" loading="lazy" decoding="async">
-          <img class="profile-logo" src="assets/logo-vertical-actual.webp" alt="" width="1256" height="1634" loading="lazy" decoding="async">
+          <img class="profile-logo" src="assets/logo-vertical-web.webp" alt="" width="800" height="1041" loading="lazy" decoding="async">
         </div>
         <div class="profile-content">
           <p class="eyebrow light">Perfil profesional</p>
@@ -813,10 +814,11 @@
               </div>
               <div class="field full">
                 <label for="message">Datos del asunto</label>
-                <textarea id="message" name="message" placeholder="Indique el órgano judicial, la actuación necesaria y cualquier dato útil para preparar el presupuesto" required maxlength="2000"></textarea>
+                <textarea id="message" name="message" aria-describedby="message-help" placeholder="Indique el órgano judicial y la actuación para la que solicita presupuesto" required maxlength="2000"></textarea>
+                <p class="field-hint" id="message-help">Describa brevemente la actuación. Evite incluir datos sensibles o información identificativa de otras personas.</p>
               </div>
             </div>
-            <button class="button button-dark submit-button" type="submit">Enviar formulario</button>
+            <button class="button button-dark submit-button" type="submit">Enviar solicitud de presupuesto</button>
           </form>
         </div>
       </div>
@@ -845,6 +847,13 @@
   </footer>
 
   <script>
+    const contactForm = document.querySelector('#contactForm');
+    const requestTextFields = contactForm.querySelectorAll('#nombre, #message');
+    contactForm.addEventListener('submit', event => {
+      requestTextFields.forEach(field => { field.value = field.value.trim(); });
+      if (!contactForm.reportValidity()) event.preventDefault();
+    });
+
     const menuButton = document.querySelector('.menu-toggle');
     const districts = document.querySelectorAll('.district');
     const mapActive = document.querySelector('.map-active');
